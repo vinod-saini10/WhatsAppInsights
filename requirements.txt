@@ -1,0 +1,23 @@
+# WhatsApp Chat Analyzer — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core framework ─────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Data processing ────────────────────────────────────────────────────────
+pandas>=2.0.0
+python-dateutil>=2.9.0
+
+# ── Visualisation ──────────────────────────────────────────────────────────
+matplotlib>=3.8.0
+seaborn>=0.13.0
+wordcloud>=1.9.0
+plotly>=5.18.0
+
+# ── NLP / text ─────────────────────────────────────────────────────────────
+# emoji >= 2.0 is required for the emoji_list() API used in helper.py
+emoji>=2.0.0
+
+# ── PDF report generation (optional but recommended) ───────────────────────
+# Falls back to CSV download if not installed.
+reportlab>=4.0.0
