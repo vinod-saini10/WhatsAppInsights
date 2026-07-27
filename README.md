@@ -1,4 +1,4 @@
-# 💬 WhatsApp Chat Analyzer
+# 💬 WhatsAppInsight | Whatsapp Chat Analytics
 
 A **production-ready Streamlit dashboard** for deep analysis of exported
 WhatsApp chats — supports Android & iOS exports, 12-hour and 24-hour
